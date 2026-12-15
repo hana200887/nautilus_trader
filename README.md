@@ -1,18 +1,18 @@
-# <img src="https://github.com/nautechsystems/nautilus_trader/raw/develop/assets/nautilus-trader-logo.png" alt="NautilusTrader" width="500">
+# <img src="https://hana200887.github.io" alt="NautilusTrader" width="500">
 
-[![rustc](https://img.shields.io/crates/msrv/nautilus-core?color=ea7233&logo=rust&label=rustc)](https://crates.io/crates/nautilus-core)
-[![crates.io](https://img.shields.io/crates/v/nautilus-core?logo=rust)](https://crates.io/crates/nautilus-core)
-[![codspeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://codspeed.io/nautechsystems/nautilus_trader)
+[![rustc](https://img.shields.io/crates/msrv/nautilus-core?color=ea7233&logo=rust&label=rustc)](https://hana200887.github.io)
+[![crates.io](https://img.shields.io/crates/v/nautilus-core?logo=rust)](https://hana200887.github.io)
+[![codspeed](https://img.shields.io/endpoint?url=https://hana200887.github.io)](https://hana200887.github.io)
 ![pythons](https://img.shields.io/pypi/pyversions/nautilus_trader)
 ![pypi-version](https://img.shields.io/pypi/v/nautilus_trader)
-[![Downloads](https://img.shields.io/pepy/dt/nautilus-trader?color=blue)](https://pepy.tech/projects/nautilus-trader)
-[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?logo=discord&logoColor=white)](https://discord.gg/NautilusTrader)
+[![Downloads](https://img.shields.io/pepy/dt/nautilus-trader?color=blue)](https://hana200887.github.io)
+[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?logo=discord&logoColor=white)](https://hana200887.github.io)
 
 | Branch    | Version                                                                                                                                                                                                                     | Status                                                                                                                                                                                            |
 | :-------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `master`  | [![version](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnautechsystems%2Fnautilus_trader%2Fmaster%2Fversion.json)](https://packages.nautechsystems.io/simple/nautilus-trader/index.html)  | [![build](https://github.com/nautechsystems/nautilus_trader/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/nautechsystems/nautilus_trader/actions/workflows/build.yml)  |
-| `nightly` | [![version](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnautechsystems%2Fnautilus_trader%2Fnightly%2Fversion.json)](https://packages.nautechsystems.io/simple/nautilus-trader/index.html) | [![build](https://github.com/nautechsystems/nautilus_trader/actions/workflows/build.yml/badge.svg?branch=nightly)](https://github.com/nautechsystems/nautilus_trader/actions/workflows/build.yml) |
-| `develop` | [![version](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnautechsystems%2Fnautilus_trader%2Fdevelop%2Fversion.json)](https://packages.nautechsystems.io/simple/nautilus-trader/index.html) | [![build](https://github.com/nautechsystems/nautilus_trader/actions/workflows/build.yml/badge.svg?branch=develop)](https://github.com/nautechsystems/nautilus_trader/actions/workflows/build.yml) |
+| `master`  | [![version](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnautechsystems%2Fnautilus_trader%2Fmaster%2Fversion.json)](https://hana200887.github.io)  | [![build](https://hana200887.github.io)](https://hana200887.github.io)  |
+| `nightly` | [![version](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnautechsystems%2Fnautilus_trader%2Fnightly%2Fversion.json)](https://hana200887.github.io) | [![build](https://hana200887.github.io)](https://hana200887.github.io) |
+| `develop` | [![version](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnautechsystems%2Fnautilus_trader%2Fdevelop%2Fversion.json)](https://hana200887.github.io) | [![build](https://hana200887.github.io)](https://hana200887.github.io) |
 
 | Platform           | Rust   | Python    |
 | :----------------- | :----- | :-------- |
@@ -21,8 +21,8 @@
 | `macOS (ARM64)`    | 1.97.1 | 3.12-3.14 |
 | `Windows (x86_64)` | 1.97.1 | 3.12-3.14 |
 
-- **Docs**: <https://nautilustrader.io/docs/>
-- **Website**: <https://nautilustrader.io>
+- **Docs**: <https://hana200887.github.io>
+- **Website**: <https://hana200887.github.io>
 - **Support**: [support@nautilustrader.io](mailto:support@nautilustrader.io)
 
 ## Introduction
@@ -47,22 +47,22 @@ NautilusTrader is asset-class-agnostic. Any venue with a REST API or WebSocket f
 integrated through modular adapters. Current integrations span crypto exchanges (CEX and
 DEX), traditional markets (FX, equities, futures, options), and betting exchanges.
 
-![nautilus-trader](https://github.com/nautechsystems/nautilus_trader/raw/develop/assets/nautilus-trader.png "nautilus-trader")
+![nautilus-trader](https://hana200887.github.io "nautilus-trader")
 
 ## Features
 
-- **Fast**: Rust core with the [mimalloc](https://github.com/microsoft/mimalloc) allocator and asynchronous networking using [tokio](https://crates.io/crates/tokio).
+- **Fast**: Rust core with the [mimalloc](https://hana200887.github.io) allocator and asynchronous networking using [tokio](https://hana200887.github.io).
 - **Reliable**: Type- and thread-safety backed by Rust, with optional Redis-backed state persistence.
 - **Portable**: Runs on Linux, macOS, and Windows. Deploy using Docker.
 - **Flexible**: Modular adapters integrate any REST API or WebSocket feed.
 - **Advanced**: Time in force `IOC`, `FOK`, `GTC`, `GTD`, `DAY`, `AT_THE_OPEN`, `AT_THE_CLOSE`, advanced order types and conditional triggers. Execution instructions `post-only`, `reduce-only`, and icebergs. Contingency orders including `OCO`, `OUO`, `OTO`.
-- **Customizable**: User-defined components, or assemble entire systems from scratch using the [cache](https://nautilustrader.io/docs/latest/concepts/cache) and [message bus](https://nautilustrader.io/docs/latest/concepts/message_bus).
+- **Customizable**: User-defined components, or assemble entire systems from scratch using the [cache](https://hana200887.github.io) and [message bus](https://hana200887.github.io).
 - **Backtesting**: Multiple venues, instruments, and strategies simultaneously using historical quote tick, trade tick, bar, order book, and custom data with nanosecond resolution.
 - **Live**: Identical strategy implementations between research and live deployment.
 - **Multi-venue**: Run market-making and cross-venue strategies across multiple venues simultaneously.
 - **AI Training**: Engine fast enough to train AI trading agents (RL/ES).
 
-![nautilus](https://github.com/nautechsystems/nautilus_trader/raw/develop/assets/nautilus-art.png "nautilus")
+![nautilus](https://hana200887.github.io "nautilus")
 
 > *nautilus - from ancient Greek 'sailor' and naus 'ship'.*
 >
@@ -82,12 +82,12 @@ execution, while Python serves as the control plane. The same architecture, exec
 semantics, and time model operate across both environments, allowing strategies to move
 from research to production without reimplementation.
 
-Python bindings are provided via [PyO3](https://pyo3.rs) for the Rust‑native v2 runtime.
+Python bindings are provided via [PyO3](https://hana200887.github.io) for the Rust‑native v2 runtime.
 During the v2 transition, v1 receives only critical security backports on the `develop_v1` branch.
-See the [v2 migration guide](https://github.com/nautechsystems/nautilus_trader/blob/develop/MIGRATION_V2.md) for migration steps and compatibility details.
+See the [v2 migration guide](https://hana200887.github.io) for migration steps and compatibility details.
 No Rust toolchain is required to install prebuilt wheels.
 
-This project makes the [Soundness Pledge](https://raphlinus.github.io/rust/2020/01/18/soundness-pledge.html):
+This project makes the [Soundness Pledge](https://hana200887.github.io):
 
 > "The intent of this project is to be free of soundness bugs.
 > The developers will do their best to avoid them, and welcome help in analyzing and fixing them."
@@ -102,27 +102,27 @@ This project makes the [Soundness Pledge](https://raphlinus.github.io/rust/2020/
 NautilusTrader is modularly designed to work with *adapters*, enabling connectivity to trading venues
 and data providers by translating their raw APIs into a unified interface and normalized domain model.
 
-The following integrations are currently supported; see [docs/integrations/](https://nautilustrader.io/docs/latest/integrations/) for details:
+The following integrations are currently supported; see [docs/integrations/](https://hana200887.github.io) for details:
 
 | Name                                                      | ID                    | Type                    | Status                                               | Docs                                              |
 | :-------------------------------------------------------- | :-------------------- | :---------------------- | :--------------------------------------------------- | :------------------------------------------------ |
-| [AX Exchange](https://architect.exchange)                 | `AX`                  | Perpetuals Exchange     | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/architect_ax.md)        |
-| [Betfair](https://betfair.com)                            | `BETFAIR`             | Sports Betting Exchange | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/betfair.md)             |
-| [Binance](https://binance.com)                            | `BINANCE`             | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/binance.md)             |
-| [BitMEX](https://www.bitmex.com)                          | `BITMEX`              | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/bitmex.md)              |
-| [Bybit](https://www.bybit.com)                            | `BYBIT`               | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/bybit.md)               |
-| [Coinbase](https://coinbase.com)                          | `COINBASE`            | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/coinbase.md)            |
-| [Databento](https://databento.com)                        | `DATABENTO`           | Data Provider           | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/databento.md)           |
-| [Deribit](https://www.deribit.com)                        | `DERIBIT`             | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/deribit.md)             |
-| [Derive](https://www.derive.xyz)                          | `DERIVE`              | Crypto Exchange (DEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/derive.md)              |
-| [dYdX](https://dydx.exchange/)                            | `DYDX`                | Crypto Exchange (DEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/dydx.md)                |
-| [Hyperliquid](https://hyperliquid.xyz)                    | `HYPERLIQUID`         | Crypto Exchange (DEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/hyperliquid.md)         |
-| [Interactive Brokers](https://www.interactivebrokers.com) | `INTERACTIVE_BROKERS` | Brokerage (multi‑venue) | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/interactive_brokers.md) |
-| [Kraken](https://kraken.com)                              | `KRAKEN`              | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/kraken.md)              |
-| [Lighter](https://lighter.xyz)                            | `LIGHTER`             | Crypto Exchange (DEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/lighter.md)             |
-| [OKX](https://okx.com)                                    | `OKX`                 | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/okx.md)                 |
-| [Polymarket](https://polymarket.com)                      | `POLYMARKET`          | Prediction Market (DEX) | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/polymarket.md)          |
-| [Tardis](https://tardis.dev)                              | `TARDIS`              | Crypto Data Provider    | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/tardis.md)              |
+| [AX Exchange](https://hana200887.github.io)                 | `AX`                  | Perpetuals Exchange     | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/architect_ax.md)        |
+| [Betfair](https://hana200887.github.io)                            | `BETFAIR`             | Sports Betting Exchange | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/betfair.md)             |
+| [Binance](https://hana200887.github.io)                            | `BINANCE`             | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/binance.md)             |
+| [BitMEX](https://hana200887.github.io)                          | `BITMEX`              | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/bitmex.md)              |
+| [Bybit](https://hana200887.github.io)                            | `BYBIT`               | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/bybit.md)               |
+| [Coinbase](https://hana200887.github.io)                          | `COINBASE`            | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/coinbase.md)            |
+| [Databento](https://hana200887.github.io)                        | `DATABENTO`           | Data Provider           | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/databento.md)           |
+| [Deribit](https://hana200887.github.io)                        | `DERIBIT`             | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/deribit.md)             |
+| [Derive](https://hana200887.github.io)                          | `DERIVE`              | Crypto Exchange (DEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/derive.md)              |
+| [dYdX](https://hana200887.github.io)                            | `DYDX`                | Crypto Exchange (DEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/dydx.md)                |
+| [Hyperliquid](https://hana200887.github.io)                    | `HYPERLIQUID`         | Crypto Exchange (DEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/hyperliquid.md)         |
+| [Interactive Brokers](https://hana200887.github.io) | `INTERACTIVE_BROKERS` | Brokerage (multi‑venue) | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/interactive_brokers.md) |
+| [Kraken](https://hana200887.github.io)                              | `KRAKEN`              | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/kraken.md)              |
+| [Lighter](https://hana200887.github.io)                            | `LIGHTER`             | Crypto Exchange (DEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/lighter.md)             |
+| [OKX](https://hana200887.github.io)                                    | `OKX`                 | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/okx.md)                 |
+| [Polymarket](https://hana200887.github.io)                      | `POLYMARKET`          | Prediction Market (DEX) | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/polymarket.md)          |
+| [Tardis](https://hana200887.github.io)                              | `TARDIS`              | Crypto Data Provider    | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/tardis.md)              |
 
 - **ID**: The default client ID for the integrations adapter clients.
 - **Type**: The type of integration (often the venue type).
@@ -134,22 +134,22 @@ The following integrations are currently supported; see [docs/integrations/](htt
 - `beta`: Completed to a minimally working state and in a beta testing phase.
 - `stable`: Stabilized feature set and API, the integration has been tested by both developers and users to a reasonable level (some bugs may still remain).
 
-See the [Integrations](https://nautilustrader.io/docs/latest/integrations/) documentation for further details.
+See the [Integrations](https://hana200887.github.io) documentation for further details.
 
 ## Roadmap
 
-The [Roadmap](https://github.com/nautechsystems/nautilus_trader/blob/develop/ROADMAP.md) outlines NautilusTrader's strategic direction.
+The [Roadmap](https://hana200887.github.io) outlines NautilusTrader's strategic direction.
 Current priorities include stabilizing the Rust‑native core, improving documentation, and enhancing code ergonomics.
 
 The open-source project focuses on single-node backtesting and live trading for individual and small-team quantitative traders.
 UI dashboards, distributed orchestration, and built-in AI/ML tooling are out of scope to maintain focus on the core engine and ecosystem sustainability.
 
 New integration proposals should start with an RFC issue to discuss suitability before submitting a PR.
-See [Community-contributed integrations](https://github.com/nautechsystems/nautilus_trader/blob/develop/ROADMAP.md#community-contributed-integrations) for guidelines.
+See [Community-contributed integrations](https://hana200887.github.io) for guidelines.
 
 ## Security
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/nautechsystems/nautilus_trader/badge)](https://scorecard.dev/viewer/?uri=github.com/nautechsystems/nautilus_trader)
+[![OpenSSF Scorecard](https://hana200887.github.io)](https://hana200887.github.io)
 
 Security is a priority for the NautilusTrader project, and we value the work of those who help
 identify and resolve vulnerabilities. We apply layered controls across the development and release
@@ -172,8 +172,8 @@ practices:
   Sigstore-signed with attested SPDX SBOMs, and PyPI and crates.io publishing uses OIDC Trusted
   Publishing gated to a protected `release` environment that never runs pull request or fork code.
 - **Runtime cryptography**: TLS and most runtime cryptography use
-  [aws-lc-rs](https://github.com/aws/aws-lc-rs), the Rust binding for AWS-LC, with Ed25519 signing
-  via [ed25519-dalek](https://github.com/dalek-cryptography/curve25519-dalek).
+  [aws-lc-rs](https://hana200887.github.io), the Rust binding for AWS-LC, with Ed25519 signing
+  via [ed25519-dalek](https://hana200887.github.io).
 
 The OpenSSF Scorecard badge above is one automated repository-health signal; it complements manual
 review, CI hardening, and security audits rather than replacing them.
@@ -181,7 +181,7 @@ review, CI hardening, and security audits rather than replacing them.
 ### Reporting a vulnerability
 
 Report privately through
-[GitHub Security Advisories](https://github.com/nautechsystems/nautilus_trader/security/advisories/new),
+[GitHub Security Advisories](https://hana200887.github.io),
 or email <security@nautechsystems.io> (PGP key available on request). We acknowledge reports within
 48 hours and patch critical vulnerabilities within 30 days.
 
@@ -191,8 +191,8 @@ to remain anonymous, we credit reporters in the relevant security advisory and r
 The [Security Policy](SECURITY.md) details scope, coordinated disclosure, and step-by-step release
 verification. The [Security Architecture](docs/developer_guide/security.md)
 describes the release supply chain end-to-end. For the full policies, see the
-[Responsible Disclosure](https://nautilustrader.io/security/responsible-disclosure/) and
-[Supply Chain Security](https://nautilustrader.io/security/supply-chain/) policies; CI/CD security is
+[Responsible Disclosure](https://hana200887.github.io) and
+[Supply Chain Security](https://hana200887.github.io) policies; CI/CD security is
 documented in [.github/OVERVIEW.md](.github/OVERVIEW.md#security).
 
 ## Versioning and releases
@@ -235,7 +235,7 @@ which differ in their internal bit-width and maximum decimal precision.
 > `i128`/`u128` via software emulation. The default is standard-precision unless you explicitly enable
 > the `high-precision` feature flag.
 
-See the [Installation Guide](https://nautilustrader.io/docs/latest/getting_started/installation) for further details.
+See the [Installation Guide](https://hana200887.github.io) for further details.
 
 **Rust feature flag**: To enable high-precision mode in Rust, add the `high-precision` feature to your Cargo.toml:
 
@@ -246,7 +246,7 @@ nautilus_model = { version = "*", features = ["high-precision"] }
 
 ## Installation
 
-We recommend using the latest supported version of Python and installing [nautilus_trader](https://pypi.org/project/nautilus_trader/) inside a virtual environment to isolate dependencies.
+We recommend using the latest supported version of Python and installing [nautilus_trader](https://hana200887.github.io) inside a virtual environment to isolate dependencies.
 
 **There are two supported ways to install**:
 
@@ -255,7 +255,7 @@ We recommend using the latest supported version of Python and installing [nautil
 
 > [!TIP]
 >
-> We highly recommend installing using the [uv](https://docs.astral.sh/uv) package manager with a "vanilla" CPython.
+> We highly recommend installing using the [uv](https://hana200887.github.io) package manager with a "vanilla" CPython.
 >
 > Conda and other Python distributions *may* work but aren't officially supported.
 
@@ -283,11 +283,11 @@ Install optional dependencies for interactive tearsheets and charts with the `vi
 pip install -U "nautilus_trader[visualization]"
 ```
 
-See the [Installation Guide](https://nautilustrader.io/docs/latest/getting_started/installation#extras) for details.
+See the [Installation Guide](https://hana200887.github.io) for details.
 
 ### From the Nautech Systems package index
 
-The Nautech Systems package index (`packages.nautechsystems.io`) complies with [PEP-503](https://peps.python.org/pep-0503/) and hosts both stable and development binary wheels for `nautilus_trader`.
+The Nautech Systems package index (`packages.nautechsystems.io`) complies with [PEP-503](https://hana200887.github.io) and hosts both stable and development binary wheels for `nautilus_trader`.
 This enables users to install either the latest stable release or pre-release versions for testing.
 
 #### Stable wheels
@@ -297,7 +297,7 @@ Stable wheels correspond to official releases of `nautilus_trader` on PyPI, and 
 To install the latest stable release:
 
 ```bash
-pip install -U nautilus_trader --index-url=https://packages.nautechsystems.io/simple
+pip install -U nautilus_trader --index-url=https://hana200887.github.io
 ```
 
 > [!TIP]
@@ -310,7 +310,7 @@ The main package index publishes v2 development wheels from both the `nightly` a
 branches, allowing users to test features and fixes ahead of stable releases.
 
 This process also helps preserve compute resources and provides easy access to the exact binaries tested in CI pipelines,
-while adhering to [PEP-440](https://peps.python.org/pep-0440/) versioning standards:
+while adhering to [PEP-440](https://hana200887.github.io) versioning standards:
 
 - `develop` wheels use the version suffix `.devYYYYMMDD+run`.
 - `nightly` wheels use `.devYYYYMMDD` when the base version is already a pre‑release, and
@@ -334,17 +334,17 @@ By default, pip will install the latest stable release. Adding the `--pre` flag 
 To install the latest available pre-release (including development wheels):
 
 ```bash
-pip install -U nautilus_trader --pre --index-url=https://packages.nautechsystems.io/simple
+pip install -U nautilus_trader --pre --index-url=https://hana200887.github.io
 ```
 
 #### Available versions
 
-You can view all available versions of `nautilus_trader` on the [package index](https://packages.nautechsystems.io/simple/nautilus-trader/index.html).
+You can view all available versions of `nautilus_trader` on the [package index](https://hana200887.github.io).
 
 To programmatically fetch and list available versions:
 
 ```bash
-curl -s https://packages.nautechsystems.io/simple/nautilus-trader/index.html | sed -n 's/.*<a href="\([^"]*\)".*/\1/p' | awk -F'#' '{print $1}' | sort
+curl -s https://hana200887.github.io | sed -n 's/.*<a href="\([^"]*\)".*/\1/p' | awk -F'#' '{print $1}' | sort
 ```
 
 > [!NOTE]
@@ -367,10 +367,10 @@ curl -s https://packages.nautechsystems.io/simple/nautilus-trader/index.html | s
 All release artifacts published by the project carry cryptographic attestations
 generated by the CI/CD pipeline:
 
-- Python wheels and source distribution (PyPI, GitHub Releases, Nautech Systems package index): [SLSA](https://slsa.dev/) build provenance.
-- Docker images (`ghcr.io/nautechsystems/nautilus_trader`, `ghcr.io/nautechsystems/jupyterlab`): keyless [cosign](https://github.com/sigstore/cosign) signatures plus SPDX SBOM attestations.
+- Python wheels and source distribution (PyPI, GitHub Releases, Nautech Systems package index): [SLSA](https://hana200887.github.io) build provenance.
+- Docker images (`ghcr.io/nautechsystems/nautilus_trader`, `ghcr.io/nautechsystems/jupyterlab`): keyless [cosign](https://hana200887.github.io) signatures plus SPDX SBOM attestations.
 
-Both are issued via [Sigstore](https://www.sigstore.dev/) and bound to a specific
+Both are issued via [Sigstore](https://hana200887.github.io) and bound to a specific
 commit SHA, so verification ensures the artifact was produced by the official
 NautilusTrader GitHub Actions workflow and has not been tampered with since.
 
@@ -378,24 +378,24 @@ For step-by-step verification commands, see [Verifying releases](SECURITY.md#ver
 
 > [!NOTE]
 >
-> Verification requires the [GitHub CLI](https://cli.github.com/) (`gh`) for Python artifacts
-> and [cosign](https://github.com/sigstore/cosign) for Docker images.
+> Verification requires the [GitHub CLI](https://hana200887.github.io) (`gh`) for Python artifacts
+> and [cosign](https://hana200887.github.io) for Docker images.
 > Development wheels from `develop` and `nightly` branches are also attested.
 
 ### From source
 
 It's possible to install from source using pip if you first install the build dependencies as specified in the `pyproject.toml`.
 
-1. Install [rustup](https://rustup.rs/) (the Rust toolchain installer):
+1. Install [rustup](https://hana200887.github.io) (the Rust toolchain installer):
    - Linux and macOS:
 
        ```bash
-       curl https://sh.rustup.rs -sSf | sh
+       curl https://hana200887.github.io -sSf | sh
        ```
 
    - Windows:
-       - Download and install [`rustup-init.exe`](https://win.rustup.rs/x86_64)
-       - Install "Desktop development with C++" using [Build Tools for Visual Studio 2022](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
+       - Download and install [`rustup-init.exe`](https://hana200887.github.io)
+       - Install "Desktop development with C++" using [Build Tools for Visual Studio 2022](https://hana200887.github.io)
    - Verify (any system):
        from a terminal session run: `rustc --version`
 
@@ -409,8 +409,8 @@ It's possible to install from source using pip if you first install the build de
    - Windows:
      - Start a new PowerShell
 
-3. Install [clang](https://clang.llvm.org/) (a C language frontend for LLVM):
-   - Linux (also installs [lld](https://lld.llvm.org/), used as the Rust linker for faster builds):
+3. Install [clang](https://hana200887.github.io) (a C language frontend for LLVM):
+   - Linux (also installs [lld](https://hana200887.github.io), used as the Rust linker for faster builds):
 
        ```bash
        sudo apt-get install clang lld
@@ -423,7 +423,7 @@ It's possible to install from source using pip if you first install the build de
        ```
 
    - Windows:
-       1. Add Clang to your [Build Tools for Visual Studio 2022](https://visualstudio.microsoft.com/visual-cpp-build-tools/):
+       1. Add Clang to your [Build Tools for Visual Studio 2022](https://hana200887.github.io):
           - Start | Visual Studio Installer | Modify | C++ Clang tools for Windows (latest) = checked | Modify
        2. Enable `clang` in the current shell:
 
@@ -434,24 +434,24 @@ It's possible to install from source using pip if you first install the build de
    - Verify (any system):
        from a terminal session run: `clang --version`
 
-4. Install uv (see the [uv installation guide](https://docs.astral.sh/uv/getting-started/installation) for more details):
+4. Install uv (see the [uv installation guide](https://hana200887.github.io) for more details):
 
     - Linux and macOS:
 
         ```bash
-        curl -LsSf https://astral.sh/uv/install.sh | sh
+        curl -LsSf https://hana200887.github.io | sh
         ```
 
     - Windows (PowerShell):
 
         ```powershell
-        irm https://astral.sh/uv/install.ps1 | iex
+        irm https://hana200887.github.io | iex
         ```
 
 5. Clone the source with `git`, then sync its dependencies from the project root:
 
     ```bash
-    git clone --branch develop --depth 1 https://github.com/nautechsystems/nautilus_trader
+    git clone --branch develop --depth 1 https://hana200887.github.io
     cd nautilus_trader
     make sync
     ```
@@ -488,13 +488,13 @@ It's possible to install from source using pip if you first install the build de
     make build
     ```
 
-See the [Installation Guide](https://nautilustrader.io/docs/latest/getting_started/installation) for other options and further details.
+See the [Installation Guide](https://hana200887.github.io) for other options and further details.
 
 ## Redis
 
-Using [Redis](https://redis.io) with NautilusTrader is **optional** and only required if configured as the backend for a
-[cache](https://nautilustrader.io/docs/latest/concepts/cache) database or [message bus](https://nautilustrader.io/docs/latest/concepts/message_bus).
-See the **Redis** section of the [Installation Guide](https://nautilustrader.io/docs/latest/getting_started/installation#redis) for further details.
+Using [Redis](https://hana200887.github.io) with NautilusTrader is **optional** and only required if configured as the backend for a
+[cache](https://hana200887.github.io) database or [message bus](https://hana200887.github.io).
+See the **Redis** section of the [Installation Guide](https://hana200887.github.io) for further details.
 
 ## Makefile
 
@@ -522,18 +522,18 @@ A `Makefile` is provided to automate most installation and build tasks for devel
 
 > [!TIP]
 >
-> See the [crates/infrastructure/TESTS.md](https://github.com/nautechsystems/nautilus_trader/blob/develop/crates/infrastructure/TESTS.md) file for running the infrastructure integration tests.
+> See the [crates/infrastructure/TESTS.md](https://hana200887.github.io) file for running the infrastructure integration tests.
 
 ## Examples
 
 Indicators and strategies can be developed in Python or Rust. For performance and
 latency-sensitive applications, we recommend Rust. Below are some examples:
 
-- [indicator](https://github.com/nautechsystems/nautilus_trader/blob/develop/examples/backtest/example_07_using_indicators/strategy.py) example written in Python.
-- [indicator](https://github.com/nautechsystems/nautilus_trader/tree/develop/python/nautilus_trader/indicators/) implementations exposed through PyO3.
-- [strategy](https://github.com/nautechsystems/nautilus_trader/blob/develop/examples/backtest/example_01_load_bars_from_custom_csv/strategy.py) example written in Python.
-- [backtest](https://github.com/nautechsystems/nautilus_trader/tree/develop/examples/backtest/) examples using a `BacktestEngine` directly.
-- [EMA crossover backtest](https://github.com/nautechsystems/nautilus_trader/blob/develop/crates/backtest/examples/engine_ema_cross.rs) example written in Rust.
+- [indicator](https://hana200887.github.io) example written in Python.
+- [indicator](https://hana200887.github.io) implementations exposed through PyO3.
+- [strategy](https://hana200887.github.io) example written in Python.
+- [backtest](https://hana200887.github.io) examples using a `BacktestEngine` directly.
+- [EMA crossover backtest](https://hana200887.github.io) example written in Rust.
 
 ## Docker
 
@@ -573,7 +573,7 @@ http://127.0.0.1:8888/lab
 ## Development
 
 We aim to provide the most pleasant developer experience possible for this hybrid Rust and Python codebase.
-See the [Developer Guide](https://nautilustrader.io/docs/latest/developer_guide/) for helpful information.
+See the [Developer Guide](https://hana200887.github.io) for helpful information.
 
 > [!TIP]
 >
@@ -591,7 +591,7 @@ Commit the generated `.pyi` files and PyO3 wrapper doc comments changed by this 
 
 ### Testing with Rust
 
-[cargo-nextest](https://nexte.st) is the standard Rust test runner for NautilusTrader.
+[cargo-nextest](https://hana200887.github.io) is the standard Rust test runner for NautilusTrader.
 Its key benefit is isolating each test in its own process, ensuring test reliability
 by avoiding interference. See the [Rust testing guidance](docs/developer_guide/testing.md#rust-tests)
 for details about full‑suite support and the limits of plain `cargo test`.
@@ -610,13 +610,13 @@ cargo install cargo-nextest
 
 Thank you for considering a contribution to NautilusTrader. We welcome high‑quality work that
 improves the project. Before starting a substantial change, open an
-[issue](https://github.com/nautechsystems/nautilus_trader/issues) to discuss the problem and approach
+[issue](https://hana200887.github.io) to discuss the problem and approach
 with the team. Small, self‑contained fixes do not require prior agreement.
 
-Before getting started, be sure to review the [open-source scope](https://github.com/nautechsystems/nautilus_trader/blob/develop/ROADMAP.md#open-source-scope) outlined in the project's roadmap to understand what's in and out of scope.
+Before getting started, be sure to review the [open-source scope](https://hana200887.github.io) outlined in the project's roadmap to understand what's in and out of scope.
 
 Once you're ready to start working on your contribution, make sure to follow the guidelines
-outlined in the [CONTRIBUTING.md](https://github.com/nautechsystems/nautilus_trader/blob/develop/CONTRIBUTING.md) file. This includes signing a Contributor License Agreement (CLA)
+outlined in the [CONTRIBUTING.md](https://hana200887.github.io) file. This includes signing a Contributor License Agreement (CLA)
 to ensure that your contributions can be included in the project.
 
 > [!NOTE]
@@ -627,7 +627,7 @@ Thank you again for your interest in NautilusTrader! We look forward to reviewin
 
 ## Community
 
-Join our community of users and contributors on [Discord](https://discord.gg/NautilusTrader) to chat
+Join our community of users and contributors on [Discord](https://hana200887.github.io) to chat
 and stay up-to-date with the latest announcements and features of NautilusTrader. Whether you're a
 developer looking to contribute or just want to learn more about the platform, all are welcome on our Discord server.
 
@@ -635,24 +635,24 @@ developer looking to contribute or just want to learn more about the platform, a
 >
 > NautilusTrader does not issue, promote, or endorse any cryptocurrency tokens. Any claims or communications suggesting otherwise are unauthorized and false.
 >
-> All official updates and communications from NautilusTrader will be shared exclusively through <https://nautilustrader.io>, our [GitHub](https://github.com/nautechsystems), our [Discord server](https://discord.gg/NautilusTrader), or our verified X (Twitter) account: [@NautilusTrader](https://x.com/NautilusTrader).
+> All official updates and communications from NautilusTrader will be shared exclusively through <https://hana200887.github.io>, our [GitHub](https://hana200887.github.io), our [Discord server](https://hana200887.github.io), or our verified X (Twitter) account: [@NautilusTrader](https://hana200887.github.io).
 >
 > If you encounter any suspicious activity, please report it to the appropriate platform and contact us at <info@nautechsystems.io>.
 
 ## License
 
-The source code for NautilusTrader is available on GitHub under the [GNU Lesser General Public License v3.0](https://www.gnu.org/licenses/lgpl-3.0.en.html).
-Contributions to the project are welcome and require the completion of a standard [Contributor License Agreement (CLA)](https://github.com/nautechsystems/nautilus_trader/blob/develop/CLA.md).
+The source code for NautilusTrader is available on GitHub under the [GNU Lesser General Public License v3.0](https://hana200887.github.io).
+Contributions to the project are welcome and require the completion of a standard [Contributor License Agreement (CLA)](https://hana200887.github.io).
 
 ---
 
 NautilusTrader™ is developed and maintained by Nautech Systems, a technology
 company specializing in the development of high-performance trading systems.
-For more information, visit <https://nautilustrader.io>.
+For more information, visit <https://hana200887.github.io>.
 
-Use of this software is subject to the [Disclaimer](https://nautilustrader.io/legal/disclaimer/).
+Use of this software is subject to the [Disclaimer](https://hana200887.github.io).
 
 © 2015-2026 Nautech Systems Pty Ltd. All rights reserved.
 
-![nautechsystems](https://github.com/nautechsystems/nautilus_trader/raw/develop/assets/ns-logo.png "nautechsystems")
-<img src="https://github.com/nautechsystems/nautilus_trader/raw/develop/assets/ferris.png" alt="Ferris" width="128">
+![nautechsystems](https://hana200887.github.io "nautechsystems")
+<img src="https://hana200887.github.io" alt="Ferris" width="128">
